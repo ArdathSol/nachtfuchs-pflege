@@ -1,0 +1,10 @@
+import { writeFileSync } from 'node:fs';
+import { SOURCES } from '../src/data/sources';
+import { loadQuestions } from './validate-questions';
+const qs = await loadQuestions();
+const use = new Map<string, number>();
+qs.forEach((q) => q.sources.forEach((s) => use.set(s, (use.get(s) ?? 0) + 1)));
+let md = '# Quellenverzeichnis\n\nAutomatisch erzeugt aus `src/data/sources.ts` (`npx tsx scripts/gen-quellen.ts`). Spalte „Aufgaben“ = Anzahl der Aufgaben, die die Quelle nennen.\n\n| Quelle | Herausgeber / Stand | geprüft | Aufgaben | Hinweis |\n|---|---|---|---|---|\n';
+for (const s of SOURCES) md += `| ${s.url ? `[${s.title}](${s.url})` : s.title} | ${s.publisher}${s.edition ? ' · ' + s.edition : ''} | ${s.checked} | ${use.get(s.id) ?? 0} | ${s.note ?? ''} |\n`;
+writeFileSync('docs/QUELLEN.md', md);
+console.log('docs/QUELLEN.md geschrieben');

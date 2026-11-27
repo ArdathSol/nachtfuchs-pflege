@@ -1,0 +1,46 @@
+ RUN  v5.1.2 /home/claude/pflegeprep
+ ✓ tests/unit/data.test.ts > Fragenpool > besteht die Schema- und Dublettenprüfung ohne Fehler 591ms
+ ✓ tests/unit/data.test.ts > Fragenpool > erreicht den Zielumfang von mindestens 300 Aufgaben 1ms
+ ✓ tests/unit/data.test.ts > Fragenpool > deckt jedes Thema und alle Aufgabentypen ab 1ms
+ ✓ tests/unit/data.test.ts > Fragenpool > jede Musterlösung erreicht volle Punktzahl, jede leere Antwort 0 5ms
+ ✓ tests/unit/data.test.ts > Fragenpool > Eignungstest-Aufgaben gehören nur zum Prüfungsweg „et“ 1ms
+ ✓ tests/unit/storage.test.ts > Speicher & Wiederaufnahme > laufende Prüfung übersteht Neuladen (neue Verbindung zur IndexedDB) 5ms
+ ✓ tests/unit/storage.test.ts > Speicher & Wiederaufnahme > abgelaufene Prüfung wird nach Neuladen automatisch abgegeben, Fehler gehen in die Kartei 3ms
+ ✓ tests/unit/storage.test.ts > Speicher & Wiederaufnahme > Sicherungskopie in localStorage gewinnt, wenn sie neuer ist (abruptes Neuladen) 1ms
+ ✓ tests/unit/storage.test.ts > Speicher & Wiederaufnahme > Export/Import-Rundreise und Ablehnung fremder Dateien 5ms
+ ✓ tests/unit/storage.test.ts > Speicher & Wiederaufnahme > Löschen entfernt alle Daten 1ms
+ ✓ tests/unit/exam.test.ts > Prüfungsauswahl > ist reproduzierbar und filtert Selbstbewertungsaufgaben ohne Option heraus 3ms
+ ✓ tests/unit/exam.test.ts > Prüfungsauswahl > filtert nach Prüfungsweg und Thema 0ms
+ ✓ tests/unit/exam.test.ts > Prüfungsauswahl > verschiedene Seeds ergeben (meist) andere Reihenfolgen 0ms
+ ✓ tests/unit/exam.test.ts > Prüfungsauswahl > wirft Fehler bei leerer Auswahl 1ms
+ ✓ tests/unit/exam.test.ts > Timer und Abgabe > berechnet Restzeit und Ablauf 1ms
+ ✓ tests/unit/exam.test.ts > Timer und Abgabe > ohne Zeitlimit läuft nie ab 0ms
+ ✓ tests/unit/exam.test.ts > Timer und Abgabe > automatische Abgabe nutzt den Zeitpunkt des Zeitablaufs, auch nach langer Abwesenheit 0ms
+ ✓ tests/unit/exam.test.ts > Timer und Abgabe > nach der Abgabe sind Antworten gesperrt und doppelte Abgabe ändert nichts 0ms
+ ✓ tests/unit/exam.test.ts > Timer und Abgabe > Markieren und Navigation 1ms
+ ✓ tests/unit/exam.test.ts > Timer und Abgabe > wertet aus: unbeantwortet zählt 0, Selbstbewertung separat 1ms
+ ✓ tests/unit/exam.test.ts > Timer und Abgabe > Auswertung vor Abgabe ist nicht möglich 0ms
+ ✓ tests/unit/scoring.test.ts > Bewertung > Einfachauswahl: richtig, falsch, unbeantwortet 3ms
+ ✓ tests/unit/scoring.test.ts > Bewertung > Mehrfachauswahl mit Teilpunkten und Abzug für Falschwahl 1ms
+ ✓ tests/unit/scoring.test.ts > Bewertung > Zuordnung: Anteil korrekter Paare 0ms
+ ✓ tests/unit/scoring.test.ts > Bewertung > Reihenfolge: Startanordnung ist gemischt und zählt erst nach Bearbeitung 1ms
+ ✓ tests/unit/scoring.test.ts > Bewertung > Berechnung: Komma, Punkt, Toleranz, ungültige Eingabe 1ms
+ ✓ tests/unit/scoring.test.ts > Bewertung > Freitext: keine automatische Note, nur Selbstbewertung 0ms
+ ✓ tests/unit/practical.test.ts > Praktische Simulation > LIS 1ms
+ ✓ tests/unit/practical.test.ts > Praktische Simulation > Musterlösung ist vollständig und sicher 1ms
+ ✓ tests/unit/practical.test.ts > Praktische Simulation > gefährlicher Schritt ist kritischer Sicherheitsfehler 0ms
+ ✓ tests/unit/practical.test.ts > Praktische Simulation > fehlender Sicherheitsschritt ist kritisch, andere fehlende nur unvollständig 0ms
+ ✓ tests/unit/practical.test.ts > Praktische Simulation > falsche Reihenfolge senkt Ordnungsqualität 0ms
+ ✓ tests/unit/practical.test.ts > Praktische Simulation > alle Simulationen: Musterlösung besteht 0ms
+ ✓ tests/unit/srs.test.ts > Fehlerkartei (Leitner) > richtige Erstantwort landet nicht in der Kartei 2ms
+ ✓ tests/unit/srs.test.ts > Fehlerkartei (Leitner) > falsche Antwort → Fach 1, sofort fällig 0ms
+ ✓ tests/unit/srs.test.ts > Fehlerkartei (Leitner) > steigt bei richtigen Wiederholungen auf und wird gemeistert 0ms
+ ✓ tests/unit/srs.test.ts > Fehlerkartei (Leitner) > Fehler in höherem Fach → zurück in Fach 1 0ms
+ ✓ tests/unit/srs.test.ts > Fehlerkartei (Leitner) > fällige werden nach Fälligkeit sortiert 0ms
+ Test Files  6 passed (6)
+      Tests  38 passed (38)
+   Start at  10:00:11
+   Duration  3.62s (environment 68%, tests 21%, import 4%, transform 3%, setup 3%, worker 1%)
+Environment  jsdom was created 6 times · 2.10s total, 68% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments

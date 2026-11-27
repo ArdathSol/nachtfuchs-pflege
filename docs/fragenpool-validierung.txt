@@ -1,0 +1,41 @@
+Fragen gesamt: 319  |  Praxis-Simulationen: 8
+Nach Typ: {
+  single: 197,
+  multi: 38,
+  match: 21,
+  oral: 9,
+  order: 13,
+  numeric: 25,
+  freetext: 16
+}
+Nach Thema: {
+  altersueber: 14,
+  anatomie: 15,
+  ausscheidung: 14,
+  delegation: 14,
+  demenz: 14,
+  doku: 14,
+  'et-rechnen': 10,
+  'et-logik': 10,
+  'et-ausdruck': 9,
+  'et-situation': 10,
+  'et-deutsch': 10,
+  'et-text': 10,
+  ernaehrung: 14,
+  grundpflege: 14,
+  hygiene: 16,
+  kommunikation: 14,
+  krankheit: 15,
+  medikamente: 15,
+  mobil: 14,
+  notfall: 15,
+  palliativ: 14,
+  prophylaxe: 14,
+  recht: 15,
+  vital: 15
+}
+Nach Prüfungsweg: { pfa: 260, aph: 244, et: 59 }
+Nach Verifikation: { lehrbuch: 284, quelle: 33, offen: 2 }
+Fallaufgaben (mit Fallbeschreibung): 23
+
+Validierung ohne Fehler.
