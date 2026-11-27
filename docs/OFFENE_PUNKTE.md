@@ -21,7 +21,7 @@
 
 ## C. Technisch
 
-14. **Kein Hosting enthalten.** Für Installation auf dem Handy muss `dist/` auf einen HTTPS-Webspace (z. B. GitHub Pages, kostenlos).
+14. Hosting: GitHub Pages unter https://ardathsol.github.io/nachtfuchs-pflege/ (Deploy per GitHub Actions bei jedem Push auf `main`, nur wenn Build, Unit- und E2E-Tests grün sind).
 15. Spracheingabe nutzt die Browser-Spracherkennung (in Chrome serverbasiert, braucht Internet) – deshalb standardmäßig aus. Nicht auf echten Geräten getestet.
 16. E2E-Tests liefen nur in Chrome (Desktop-Chrome mit Mobil-Emulation: Pixel 7 und 360 × 640). **Safari/iOS und Firefox ungetestet**, ebenso echte Geräte und Screenreader.
 17. Barrierefreiheit: semantische Rollen, Fokusmarkierung, ARIA-Live für Zeitwarnungen umgesetzt; kein formaler WCAG-Audit.
